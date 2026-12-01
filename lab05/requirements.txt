@@ -1,0 +1,8 @@
+numpy
+matplotlib
+ipympl
+pillow
+ipywidgets
+notebook
+scipy
+scikit-image
